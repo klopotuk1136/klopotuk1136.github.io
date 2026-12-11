@@ -1,0 +1,24 @@
+# Site settings — edit these.
+title: Pavel Klapatsiuk
+author: Pavel Klapatsiuk
+description: A personal blog.
+url: "https://klopotuk1136.github.io"
+baseurl: ""
+
+# Markdown + LaTeX. kramdown turns $$...$$ into MathJax-ready output.
+markdown: kramdown
+kramdown:
+  input: GFM
+  math_engine: mathjax
+  syntax_highlighter: rouge
+
+permalink: /:year/:month/:day/:title/
+
+plugins:
+  - jekyll-feed
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
