@@ -1,0 +1,17 @@
+<script>
+  window.MathJax = {
+    tex: {
+      // $...$ and \(...\) inline; $$...$$ and \[...\] display.
+      inlineMath: [['$', '$'], ['\\(', '\\)']],
+      displayMath: [['$$', '$$'], ['\\[', '\\]']],
+      processEscapes: true,
+      tags: 'ams',
+      // Your own LaTeX shortcuts, e.g. \R for the reals:
+      macros: {
+        R: '\\mathbb{R}',
+        N: '\\mathbb{N}'
+      }
+    }
+  };
+</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
